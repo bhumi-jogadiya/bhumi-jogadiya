@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Bhumi Jogadiya from Bhavnagar, Gujarat. I am currently pursuing my B.Tech in Information Technology at Birla Vishvakarma Mahavidyalaya, Anand. I have completed my Diploma in Computer Engineering from Sir Bhavsinhji Polytechnic.<br><br>I have a strong interest in software development and enjoy working with Python, SQL, and MySQL. I am eager to learn new technologies, improve my programming skills, and apply my knowledge to real-world projects. I am a hardworking and enthusiastic learner who is looking for opportunities to gain practical experience and grow as a software developer.
+I am Bhumi Jogadiya, currently pursuing my B.Tech in Information Technology at Birla Vishvakarma Mahavidyalaya, Anand. I have completed my Diploma in Computer Engineering from Sir Bhavsinhji Polytechnic.<br><br>I have a strong interest in software development and enjoy working with Python, SQL, and MySQL. I am eager to learn new technologies, improve my programming skills, and apply my knowledge to real-world projects. I am a hardworking and enthusiastic learner who is looking for opportunities to gain practical experience and grow as a software developer.
 
 
 ## 🌐 Socials:
